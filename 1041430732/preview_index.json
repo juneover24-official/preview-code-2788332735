@@ -1,6 +1,14 @@
 {
   "qq_number": "2788332735",
   "group_number": "1041430732",
-  "updated_at": "2026-12-05T11:51:33+00:00",
-  "skins": []
+  "updated_at": "2026-12-05T12:02:11+00:00",
+  "skins": [
+    {
+      "name": "哈姆太郎酱酱酱",
+      "file": "xklの哈姆太郎-字脆.bds",
+      "thumb": "xklの哈姆太郎-字脆.bds_py_26_light_thumb.png",
+      "full": "xklの哈姆太郎-字脆.bds_py_26_light_thumb.png",
+      "file_id": "667975768ad4659c3b2cf6c8dd7d1b52"
+    }
+  ]
 }
